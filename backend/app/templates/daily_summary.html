@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <body style="font-family: Arial, sans-serif; color: #0f172a; background: #f8fafc; padding: 24px;">
+    <div style="max-width: 720px; margin: 0 auto; background: white; border-radius: 20px; padding: 24px; border: 1px solid #e2e8f0;">
+    <h2 style="margin-top: 0;">Apex Capital Daily Close Summary</h2>
+    <p>{{ summary }}</p>
+    <ul>
+      <li>Period: {{ period }}</li>
+      <li>Completion: {{ completion }}%</li>
+      <li>Critical issues: {{ critical_issues }}</li>
+    </ul>
+    <h3>Top Open Items</h3>
+    <ul>
+      {% for issue in top_issues %}
+      <li>{{ issue.title }} ({{ issue.severity }})</li>
+      {% endfor %}
+    </ul>
+    </div>
+  </body>
+</html>
